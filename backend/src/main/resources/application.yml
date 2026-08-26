@@ -1,0 +1,23 @@
+server:
+  port: ${SERVER_PORT:8089}
+
+spring:
+  profiles:
+    # 默认连接 MySQL 8（application-mysql.yml）；无 MySQL 的环境可用 --spring.profiles.active=local 切换内置 H2
+    active: ${SPRING_PROFILES_ACTIVE:mysql}
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 30MB
+  jackson:
+    time-zone: Asia/Shanghai
+    date-format: yyyy-MM-dd HH:mm:ss
+    serialization:
+      write-dates-as-timestamps: false
+
+app:
+  upload-dir: ${APP_UPLOAD_DIR:./uploads}
+
+logging:
+  level:
+    com.innflow: info
