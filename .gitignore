@@ -1,0 +1,14 @@
+# 依赖与构建产物
+node_modules/
+dist/
+target/
+
+# 本地环境变量与上传文件
+.env
+uploads/
+
+# IDE / 系统
+.idea/
+.vscode/
+*.iml
+.DS_Store
